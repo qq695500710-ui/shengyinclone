@@ -1,0 +1,55 @@
+# 敏感配置
+.env
+
+# 音频文件
+*.mp3
+*.m4a
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# publish-cleanup
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.rar
+*.tar.gz
+*.pem
+.env
+.env.*
+coverage/
+.cache/
+.idea/
+.cursor/
+*.exe
+*.dll
+public/uploads/
+storage/*.sqlite
+chrome_user_data/
+Python311/
